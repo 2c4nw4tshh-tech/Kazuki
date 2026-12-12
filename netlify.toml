@@ -1,0 +1,5 @@
+# The site is shipped as a zip archive containing a single static index.html.
+# The build step unpacks it into dist/, which Netlify then publishes.
+[build]
+  command = "unzip -o kazuki-netlify.zip -d dist"
+  publish = "dist"
